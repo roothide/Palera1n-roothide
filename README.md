@@ -19,13 +19,7 @@ for MacOS/Linux Users, unzip [`palehide.zip`](https://github.com/roothide/palera
 - Step 2:
 
 after device boot successful, a message should show up on Home Screen, and palera1n(roothide) will auto install TrollStore on your device. 
-then you can be able to install:
-
-1): [roothide Dopamine2](https://github.com/roothide/Dopamine2-roothide) (iOS 15/16)
-
-2): [roothide Bootstrap 2.0](https://github.com/roothide/Bootstrap) (iPadOS 17/18) (not released yet)
-
-
+then you can install [roothide Dopamine](https://github.com/roothide/Dopamine2-roothide) to finish the jailbreak.
 
 
 ![image](image.jpeg)
